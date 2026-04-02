@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+textblob
+deep-translator
+openpyxl
+scikit-learn
+nltk
+google-generativeai
